@@ -1,0 +1,8 @@
+src/__pycache__
+configs/*
+!configs/template/config.py
+!configs/template_complex/config.py
+data/*
+!/data/.gitkeep
+output/*
+!/output/.gitkeep
