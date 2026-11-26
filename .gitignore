@@ -1,7 +1,8 @@
 src/__pycache__
 configs/*
-!configs/template/config.py
-!configs/template_complex/config.py
+!/configs/.gitkeep
+!/configs/template/*
+!/configs/template_complex/*
 data/*
 !/data/.gitkeep
 output/*
